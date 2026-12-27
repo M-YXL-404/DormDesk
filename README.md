@@ -1,6 +1,14 @@
 # DormDesk — Dormitory Management System
 
-A desktop **Dormitory Management System** built with **C# WinForms (.NET Framework 4.8)** and **SQLite**. It provides a clean dashboard and full CRUD workflows for managing students, rooms, allocations, student room lookups, maintenance tickets, and CSV occupancy reports.
+A desktop **Dormitory Management System** built with **C# WinForms (.NET Framework 4.8)** and **SQLite**. It provides a dashboard and full CRUD workflows for managing students, rooms, allocations, student room lookups, maintenance tickets, and CSV occupancy reports.
+
+## Default Login
+| Field | Value |
+| :--- | :--- |
+| **Username** | `admin` |
+| **Password** | `Admin123!` |
+
+*(If you changed the seeded password in `Database.cs`, update this table to match.)*
 
 ## Features
 - **Dashboard:** Live KPI overview of total students, rooms, active stays, and open maintenance requests.
